@@ -1,10 +1,24 @@
+<div align="center">
+
 # rain-pipeline
 
 **A hypothesis can fail. Its evidence should remain standing.**
 
 Start with a recorded experiment that failed. Then follow its report back to the registered rules and replay the run. This workbench preserves the criteria that were in force before each result appeared.
 
-[**Inspect the failed experiment →**](runs/20261004T174209Z/REPORT.md) · [**Read a passed run →**](runs/20261004T181106Z/REPORT.md) · [**See what the data could decide →**](#vii-the-dress-rehearsal-nobody-held) · [**Set up and replay →**](#x-setup) · [**Verify the evidence chain →**](docs/EVIDENCE.md) · [**Current R.A.I.N. Lab →**](https://github.com/topherchris420/lop-nur-twin)
+**[Inspect the failed experiment](runs/20261004T174209Z/REPORT.md)** · [Read a passed run](runs/20261004T181106Z/REPORT.md) · [Set up and replay](#x-setup)
+
+[See what the data could decide](#vii-the-dress-rehearsal-nobody-held) · [Verify the evidence chain](docs/EVIDENCE.md) · [Current R.A.I.N. Lab](https://github.com/topherchris420/lop-nur-twin)
+
+<a href="runs/20261004T174209Z/REPORT.md"><img src="runs/20261004T174209Z/figure.png" alt="Detection by breathing frequency and lag window from the failed held-out Fantasia experiment V3D-EXP-0002" width="850"></a>
+
+<sub>V3D-EXP-0002 · held-out Fantasia windows. The registered hypothesis was not supported: the wider lag window yielded zero gain in slow-breathing detection.</sub>
+
+</div>
+
+---
+
+## What the pipeline keeps visible
 
 **Four things to inspect first:**
 
